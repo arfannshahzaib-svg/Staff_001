@@ -1,242 +1,117 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Royal Live Camera</title>
-
+<title>Manager Hiring - PAYEER DIGITAL ISLAMIC BANK</title>
 <style>
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
+*{box-sizing:border-box}
+body{
+ margin:0;
+ font-family:Arial,sans-serif;
+ background:#f2f3f5;
+ color:#17202a;
+ display:flex;
+ justify-content:center;
+ align-items:center;
+ min-height:100vh;
+ padding:18px;
 }
-
-body {
-  background: #071426;
-  color: #ffffff;
-  font-family: Arial, sans-serif;
-  min-height: 100vh;
+.card{
+ width:100%;
+ max-width:420px;
+ background:white;
+ border:1px solid #ddd;
+ border-radius:15px;
+ padding:30px 22px;
+ text-align:center;
+ box-shadow:0 5px 25px #00000012;
 }
-
-header {
-  padding: 20px;
-  text-align: center;
-  background: #0b1d35;
-  border-bottom: 1px solid #d4af37;
+.logo{
+ font-size:24px;
+ font-weight:bold;
+ letter-spacing:1px;
 }
-
-header h1 {
-  color: #d4af37;
-  font-size: 27px;
+.line{
+ height:2px;
+ background:#222;
+ margin:20px 0;
 }
-
-header p {
-  color: #ccc;
-  margin-top: 8px;
+h1{font-size:25px;margin:20px 0 10px}
+.name{
+ font-size:27px;
+ font-weight:bold;
+ margin:15px 0;
 }
-
-.container {
-  max-width: 700px;
-  margin: auto;
-  padding: 20px;
+.position{
+ font-size:17px;
+ margin:10px 0;
 }
-
-.camera-box {
-  background: #10233d;
-  border: 2px solid #d4af37;
-  border-radius: 18px;
-  overflow: hidden;
-  margin-top: 20px;
+.status{
+ border:1px solid #222;
+ padding:10px;
+ margin:20px 0;
+ font-weight:bold;
 }
-
-.camera-title {
-  padding: 15px;
-  text-align: center;
-  color: #d4af37;
-  font-weight: bold;
+.signature{
+ font-family:cursive;
+ font-size:29px;
+ font-style:italic;
+ margin-top:12px;
 }
-
-video {
-  width: 100%;
-  height: 350px;
-  background: #000;
-  object-fit: cover;
-  display: block;
+.ceo{
+ font-weight:bold;
+ margin-top:8px;
 }
-
-.status {
-  text-align: center;
-  padding: 15px;
-  color: #ffcc00;
-  font-weight: bold;
-}
-
-.buttons {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 12px;
-  margin-top: 20px;
-}
-
-button {
-  padding: 15px;
-  border: none;
-  border-radius: 12px;
-  font-size: 16px;
-  font-weight: bold;
-  cursor: pointer;
-}
-
-.start {
-  background: #d4af37;
-  color: #071426;
-}
-
-.stop {
-  background: #c62828;
-  color: white;
-}
-
-.switch {
-  background: #17385d;
-  color: #d4af37;
-  border: 1px solid #d4af37;
-}
-
-.full {
-  grid-column: span 2;
-}
-
-.info {
-  margin-top: 20px;
-  background: #10233d;
-  border-radius: 12px;
-  padding: 15px;
-  color: #ccc;
-  line-height: 1.6;
-}
-
-footer {
-  text-align: center;
-  padding: 25px;
-  color: #d4af37;
+.footer{
+ font-size:11px;
+ color:#666;
+ margin-top:25px;
 }
 </style>
 </head>
-
 <body>
+<div class="card">
 
-<header>
-  <h1>ROYAL LIVE CAMERA</h1>
-  <p>Live Camera Monitoring System</p>
-</header>
+<div class="logo">PAYEER DIGITAL<br>ISLAMIC BANK</div>
 
-<div class="container">
+<div class="line"></div>
 
-  <div class="camera-box">
-    <div class="camera-title">
-      📹 LIVE CAMERA
-    </div>
+<h1>Hello, Welcome!</h1>
 
-    <video id="video" autoplay playsinline muted></video>
+<div class="name">Daniyal Ali</div>
 
-    <div class="status" id="status">
-      Camera Offline
-    </div>
-  </div>
-
-  <div class="buttons">
-
-    <button class="start" onclick="startCamera()">
-      ▶ Start Camera
-    </button>
-
-    <button class="stop" onclick="stopCamera()">
-      ■ Stop Camera
-    </button>
-
-    <button class="switch full" onclick="switchCamera()">
-      🔄 Switch Camera
-    </button>
-
-  </div>
-
-  <div class="info">
-    <h3 style="color:#d4af37;">Camera Information</h3>
-    <p id="cameraInfo">Camera is not started.</p>
-    <p>Permission is required to access your device camera.</p>
-  </div>
-
+<div class="position">
+You are being hired as
+<br><b>MANAGER</b>
 </div>
 
-<footer>
-  Royal Live Camera System
-</footer>
+<div class="status">
+MANAGER APPOINTMENT
+</div>
 
-<script>
-let stream = null;
-let facingMode = "environment";
+<p>
+Welcome to Payeer Digital Islamic Bank.
+We are pleased to welcome you to the management team.
+</p>
 
-const video = document.getElementById("video");
-const statusText = document.getElementById("status");
-const cameraInfo = document.getElementById("cameraInfo");
+<div class="line"></div>
 
-async function startCamera() {
-  try {
-    stopCamera();
+<p>Authorized By</p>
 
-    stream = await navigator.mediaDevices.getUserMedia({
-      video: {
-        facingMode: facingMode
-      },
-      audio: true
-    });
+<div class="signature">Abdul Manan</div>
 
-    video.srcObject = stream;
-    await video.play();
+<div class="ceo">
+Founder & CEO<br>
+PAYEER DIGITAL ISLAMIC BANK
+</div>
 
-    statusText.innerText = "● CAMERA LIVE";
-    statusText.style.color = "#00ff88";
+<div class="footer">
+Official Internal Appointment Notice<br>
+© 2026 PAYEER DIGITAL ISLAMIC BANK
+</div>
 
-    cameraInfo.innerText =
-      "Camera running successfully.";
-
-  } catch (error) {
-    statusText.innerText = "Camera Error";
-
-    cameraInfo.innerText =
-      error.name + ": " + error.message;
-
-    alert("Please allow camera and microphone permission.");
-  }
-}
-
-function stopCamera() {
-  if (stream) {
-    stream.getTracks().forEach(track => track.stop());
-    stream = null;
-  }
-
-  video.srcObject = null;
-
-  statusText.innerText = "Camera Offline";
-  statusText.style.color = "#ffcc00";
-
-  cameraInfo.innerText = "Camera is not started.";
-}
-
-async function switchCamera() {
-  facingMode =
-    facingMode === "environment"
-      ? "user"
-      : "environment";
-
-  await startCamera();
-}
-
-window.addEventListener("beforeunload", stopCamera);
-</script>
-
+</div>
 </body>
 </html>
